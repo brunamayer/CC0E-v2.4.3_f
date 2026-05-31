@@ -1,5 +1,5 @@
 """
-CCOE v2.6 — Thread de Renderizacao.
+CCOE v2.4.3 — Thread de Renderizacao.
 
 Logica da mascara:
   - Mascara e um video branco com elipse preta sobre o olho da mulher
@@ -337,7 +337,7 @@ class ThreadRenderizacao(threading.Thread):
 
         # Cor de fundo definida no config; se nao existir, usa preto.
         # Importante: OpenCV usa BGR, nao RGB.
-        background_cor = CONFIG.get("background_cor", (0, 0, 0))
+        background_cor = CONFIG.get("background_cor", (210, 210, 210))
         camada_baixo[:] = background_cor
 
         # Coloca o olho somente na camada de baixo

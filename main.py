@@ -1,5 +1,5 @@
 """
-CCOE v2.4 — Contra a Cegueira da Ordem Estabelecida
+CCOE v2.4.3 — Contra a Cegueira da Ordem Estabelecida
 Grupo Realidades — USP
 """
 

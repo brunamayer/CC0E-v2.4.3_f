@@ -32,13 +32,13 @@ CONFIG = {
     "cena1_video": "cenas/cena1.mp4",
     "cena2_video": "cenas/cena2.mp4",
     "mascara_alpha_video": "cenas/mascara_alpha.mp4",
-    "cena1_cor": (0, 0, 0),
-    "cena2_cor": (255, 0, 0),
+    "cena1_cor": (210, 210, 210),
+    "cena2_cor": (210, 210, 210),
 
     # Posição e tamanho do olho na cena 2
-    "olho_posicao_x": 774,
-    "olho_posicao_y": 312,
-    "olho_tamanho": (170, 127),
+    "olho_posicao_x": 769,
+    "olho_posicao_y": 330,
+    "olho_tamanho": (200, 150),
 
     # --- Transicoes ---
     "transicao_frames": 10,
@@ -46,10 +46,10 @@ CONFIG = {
 
     # --- ROI ---
     "roi_ativo": True,
-    "roi_x1": 0.2802,
-    "roi_y1": 0.6000,
-    "roi_x2": 0.6458,
-    "roi_y2": 0.9944,
+    "roi_x1": 0.3010,
+    "roi_y1": 0.4167,
+    "roi_x2": 0.6469,
+    "roi_y2": 0.8861,
 
     # --- Detecção Hough ---
     "calibracao_ativa": False,
