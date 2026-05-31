@@ -77,6 +77,6 @@ Todos os calibradores escrevem direto no `config.py` — não é preciso editar 
 
 ---
 
-> Para instruções de instalação, execução e calibração passo a passo, veja **[INSTRUCOES.md](INSTRUCOES.md)**.
+> Para instruções de instalação, execução e calibração passo a passo, veja **[instrucoes.md](instrucoes.md)**.
 
 *Grupo Realidades — Laboratório de Intermídia, ECA/USP*
