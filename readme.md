@@ -71,9 +71,10 @@ Todos os calibradores escrevem direto no `config.py` — não é preciso editar 
 
 ## Próximos passos
 
-- [ ] Projetar e construir a caixa física
+- [ ] Projetar e construir a caixa física (camera mais longe do olho?)
 - [ ] Testar desempenho no Raspberry Pi
 - [ ] Calibração final na caixa da instalação
+- [ ] editar vídeo Cena 2 (melhorar a dinamica de velocidade)
 
 ---
 
